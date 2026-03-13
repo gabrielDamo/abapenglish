@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriel Damo — ABAP Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ABAP Terminal Modal -->
+  <div class="terminal-overlay" id="terminalOverlay">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <span class="terminal-title">ABAP Shell — gabriel_damo_portfolio.abap</span>
+        <button class="terminal-close" id="terminalClose">✕</button>
+      </div>
+      <div class="terminal-body" id="terminalBody">
+        <div class="t-line"><span class="t-ok">SAP ABAP Terminal v1.0 — Gabriel Damo Portfolio</span></div>
+        <div class="t-line"><span class="t-out">Type <span class="t-accent">help</span> to see available commands.</span></div>
+        <div class="t-line">&nbsp;</div>
+      </div>
+      <div class="terminal-hint">Try: help · whoami · skills · contact · clear</div>
+      <div class="terminal-input-row">
+        <span class="t-prompt-label">ABAP&gt;&nbsp;</span>
+        <input class="terminal-input" id="terminalInput" type="text" placeholder="enter a command..." autocomplete="off" spellcheck="false" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">gabriel.damo</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <div class="nav-right">
+        <div class="otw-badge">
+          <span class="otw-dot"></span>
+          Open to Opportunities
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html"    class="nav-link active">Home</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="blog.html"     class="nav-link">Blog</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-track">
+            <span class="toggle-icon sun">☀️</span>
+            <span class="toggle-icon moon">🌙</span>
+            <span class="toggle-thumb"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <main class="hero">
+    <div class="container">
+      <div class="hero-left">
+        <div class="tag-line">
+          <span class="tag-dot"></span>
+          <span class="mono">Business Partner Trainee · ABAP Developer</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line line-1">Hello,</span>
+          <span class="line line-2">I'm <em>Gabriel Damo.</em></span>
+          <span class="line line-3">I build in</span>
+          <span class="line line-4 accent-line">ABAP.</span>
+        </h1>
+
+        <p class="hero-desc">
+          Business Partner Trainee at the intersection of <strong>business and technology</strong> —
+          understanding enterprise needs while sharpening my skills in
+          <strong>SAP ABAP development</strong>. Turning business logic into clean, efficient code.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#about" class="btn btn-primary">Learn more</a>
+          <a href="mailto:gabriel.damo@email.com" class="btn btn-ghost">Get in touch</a>
+          <button class="btn btn-terminal" id="openTerminal">
+            <span class="mono">&gt;_</span> ABAP Shell
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value mono" data-count="1" data-suffix="yr+">0</span>
+            <span class="stat-label">Studying ABAP</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value mono" data-count="6" data-suffix="">0</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value mono" data-count="3" data-suffix=" plat">0</span>
+            <span class="stat-label">Platforms</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="code-card">
+          <div class="code-card-header">
+            <span class="code-dot red"></span>
+            <span class="code-dot yellow"></span>
+            <span class="code-dot green"></span>
+            <span class="code-filename mono">gabriel_damo.abap</span>
+          </div>
+          <div class="code-body">
+            <pre class="code-block"><span class="kw">REPORT</span> <span class="nm">z_gabriel_damo</span><span class="op">.</span>
+
+<span class="kw">CLASS</span> <span class="nm">lcl_developer</span> <span class="kw">DEFINITION</span><span class="op">.</span>
+  <span class="kw">PUBLIC SECTION</span><span class="op">.</span>
+    <span class="kw">DATA</span><span class="op">:</span> name    <span class="kw">TYPE</span> string
+                  <span class="kw">VALUE</span> <span class="str">'Gabriel Damo'</span><span class="op">,</span>
+          role    <span class="kw">TYPE</span> string
+                  <span class="kw">VALUE</span> <span class="str">'BP Trainee'</span><span class="op">,</span>
+          passion <span class="kw">TYPE</span> string
+                  <span class="kw">VALUE</span> <span class="str">'ABAP Development'</span><span class="op">.</span>
+    <span class="kw">METHODS</span><span class="op">:</span> introduce<span class="op">.</span>
+<span class="kw">ENDCLASS</span><span class="op">.</span>
+
+<span class="kw">CLASS</span> <span class="nm">lcl_developer</span> <span class="kw">IMPLEMENTATION</span><span class="op">.</span>
+  <span class="kw">METHOD</span> introduce<span class="op">.</span>
+    <span class="kw">WRITE</span><span class="op">:</span> <span class="str">'Hello, World!'</span><span class="op">,</span>
+           <span class="str">'Let&apos;s build something.'</span><span class="op">.</span>
+  <span class="kw">ENDMETHOD</span><span class="op">.</span>
+<span class="kw">ENDCLASS</span><span class="op">.</span>
+
+<span class="kw">START-OF-SELECTION</span><span class="op">.</span>
+  <span class="kw">DATA</span><span class="op">(</span>lo_dev<span class="op">)</span> <span class="op">=</span> <span class="kw">NEW</span> <span class="nm">lcl_developer</span><span class="op">( ).</span>
+  lo_dev<span class="op">-></span>introduce<span class="op">( ).</span></pre>
+          </div>
+          <div class="code-cursor"></div>
+        </div>
+        <div class="floating-chip chip-1 mono">OOP ABAP</div>
+        <div class="floating-chip chip-2 mono">SAP ERP</div>
+        <div class="floating-chip chip-3 mono">Business Logic</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- About Strip -->
+  <section class="about-strip" id="about">
+    <div class="container">
+      <div class="strip-label mono">About Me</div>
+      <h2 class="strip-title">Where Business Meets <span class="accent">Code</span></h2>
+      <p class="strip-text">
+        I'm Gabriel Damo — a <strong>Business Partner Trainee</strong> diving deep into the SAP world.
+        My day-to-day involves understanding business needs and processes, while my passion
+        drives me to build solutions through <strong>ABAP development</strong>.
+        I believe the best developers understand not just the <em>how</em>,
+        but the <em>why</em> behind every system.
+      </p>
+      <div class="skills-row">
+        <div class="skill-badge"><span class="badge-icon">⬡</span><span>ABAP Objects</span></div>
+        <div class="skill-badge"><span class="badge-icon">⬡</span><span>SAP Modules</span></div>
+        <div class="skill-badge"><span class="badge-icon">⬡</span><span>Business Analysis</span></div>
+        <div class="skill-badge"><span class="badge-icon">⬡</span><span>Reports &amp; ALV</span></div>
+        <div class="skill-badge"><span class="badge-icon">⬡</span><span>Function Modules</span></div>
+        <div class="skill-badge"><span class="badge-icon">⬡</span><span>Business Partnership</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Gabriel Damo — Built with purpose.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

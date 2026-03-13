@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Gabriel Damo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="projects.css" />
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">gabriel.damo</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html"    class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="blog.html"     class="nav-link">Blog</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-track">
+            <span class="toggle-icon sun">☀️</span>
+            <span class="toggle-icon moon">🌙</span>
+            <span class="toggle-thumb"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="tag-line">
+        <span class="tag-dot"></span>
+        <span class="mono">ABAP Development · SAP Ecosystem</span>
+      </div>
+      <h1 class="page-title">My <em>Projects</em> &amp;<br />Learning Journey</h1>
+      <p class="page-subtitle">
+        A collection of ABAP studies, business solutions and experiments built while growing
+        as a <strong>Business Partner Trainee</strong> in the SAP world.
+      </p>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="abap">ABAP</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+        <button class="filter-btn" data-filter="study">Study</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section class="projects-section">
+    <div class="container">
+      <div class="projects-grid">
+
+        <article class="project-card reveal" data-category="abap">
+          <div class="card-top">
+            <div class="card-icon">⬡</div>
+            <span class="card-status status-wip">In Progress</span>
+          </div>
+          <h3 class="card-title">Customer Report — ALV Grid</h3>
+          <p class="card-desc">Interactive report using ALV Grid to display and filter customer data. Includes custom toolbar buttons, column sorting and export to Excel.</p>
+          <div class="card-tags">
+            <span class="tag">ABAP OOP</span>
+            <span class="tag">ALV Grid</span>
+            <span class="tag">CL_GUI_ALV_GRID</span>
+          </div>
+          <div class="card-footer">
+            <span class="mono card-lang">ABAP</span>
+            <div class="card-dots">
+              <span class="cdot filled"></span><span class="cdot filled"></span>
+              <span class="cdot filled"></span><span class="cdot"></span><span class="cdot"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="abap">
+          <div class="card-top">
+            <div class="card-icon">◈</div>
+            <span class="card-status status-done">Completed</span>
+          </div>
+          <h3 class="card-title">Hello World — OOP ABAP</h3>
+          <p class="card-desc">First structured ABAP program using OOP concepts: class definition, methods, data declarations and START-OF-SELECTION event.</p>
+          <div class="card-tags">
+            <span class="tag">OOP</span><span class="tag">CLASS</span><span class="tag">METHODS</span>
+          </div>
+          <div class="card-footer">
+            <span class="mono card-lang">ABAP</span>
+            <div class="card-dots">
+              <span class="cdot filled"></span><span class="cdot filled"></span>
+              <span class="cdot filled"></span><span class="cdot filled"></span><span class="cdot filled"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="business">
+          <div class="card-top">
+            <div class="card-icon">◇</div>
+            <span class="card-status status-wip">In Progress</span>
+          </div>
+          <h3 class="card-title">Business Requirements Mapping</h3>
+          <p class="card-desc">Documenting and mapping business processes as a BP Trainee — translating stakeholder needs into structured functional requirements.</p>
+          <div class="card-tags">
+            <span class="tag">Business Analysis</span><span class="tag">Process Mapping</span><span class="tag">SAP</span>
+          </div>
+          <div class="card-footer">
+            <span class="mono card-lang">Business</span>
+            <div class="card-dots">
+              <span class="cdot filled"></span><span class="cdot filled"></span>
+              <span class="cdot filled"></span><span class="cdot filled"></span><span class="cdot"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="abap">
+          <div class="card-top">
+            <div class="card-icon">⬡</div>
+            <span class="card-status status-wip">In Progress</span>
+          </div>
+          <h3 class="card-title">Function Module — Data Validation</h3>
+          <p class="card-desc">Reusable function module to validate and clean input data. Handles error messages and exception handling in ABAP.</p>
+          <div class="card-tags">
+            <span class="tag">Function Module</span><span class="tag">Exception Handling</span><span class="tag">SE37</span>
+          </div>
+          <div class="card-footer">
+            <span class="mono card-lang">ABAP</span>
+            <div class="card-dots">
+              <span class="cdot filled"></span><span class="cdot filled"></span>
+              <span class="cdot"></span><span class="cdot"></span><span class="cdot"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="study">
+          <div class="card-top">
+            <div class="card-icon">◈</div>
+            <span class="card-status status-study">Studying</span>
+          </div>
+          <h3 class="card-title">SAP Modules Overview</h3>
+          <p class="card-desc">Deep dive into core SAP modules — MM, SD, FI — to understand how business processes connect across the ERP system.</p>
+          <div class="card-tags">
+            <span class="tag">MM</span><span class="tag">SD</span><span class="tag">FI</span><span class="tag">ERP</span>
+          </div>
+          <div class="card-footer">
+            <span class="mono card-lang">Study</span>
+            <div class="card-dots">
+              <span class="cdot filled"></span><span class="cdot filled"></span>
+              <span class="cdot filled"></span><span class="cdot"></span><span class="cdot"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="study">
+          <div class="card-top">
+            <div class="card-icon">◇</div>
+            <span class="card-status status-study">Studying</span>
+          </div>
+          <h3 class="card-title">ABAP Dictionary &amp; Data Types</h3>
+          <p class="card-desc">Exploring the ABAP Dictionary (SE11) — creating and managing transparent tables, structures, data elements and domains.</p>
+          <div class="card-tags">
+            <span class="tag">SE11</span><span class="tag">Data Dictionary</span><span class="tag">Transparent Table</span>
+          </div>
+          <div class="card-footer">
+            <span class="mono card-lang">Study</span>
+            <div class="card-dots">
+              <span class="cdot filled"></span><span class="cdot filled"></span>
+              <span class="cdot"></span><span class="cdot"></span><span class="cdot"></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Code Explorer -->
+  <section class="explorer-section">
+    <div class="container">
+      <div class="section-label">// Code Explorer</div>
+      <h2 class="section-title">Browse &amp; <em>Download</em> My Code</h2>
+      <p class="section-sub">Click any file to preview the source code. Download it directly to use or study.</p>
+
+      <div class="explorer-layout">
+
+        <!-- File Tree -->
+        <div class="file-tree" id="fileTree">
+
+          <div class="tree-folder open" data-folder="reports">
+            <div class="folder-row">
+              <span class="folder-arrow">▾</span>
+              <span class="folder-icon">📁</span>
+              <span class="folder-name">reports</span>
+            </div>
+            <div class="folder-children">
+              <div class="tree-file" data-file="alv_customer_report">
+                <span class="file-icon">📄</span>
+                <span class="file-name">z_alv_customer_report.abap</span>
+                <span class="file-badge wip">WIP</span>
+              </div>
+              <div class="tree-file" data-file="hello_world">
+                <span class="file-icon">📄</span>
+                <span class="file-name">z_hello_world.abap</span>
+                <span class="file-badge done">Done</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tree-folder" data-folder="function_modules">
+            <div class="folder-row">
+              <span class="folder-arrow">▸</span>
+              <span class="folder-icon">📁</span>
+              <span class="folder-name">function_modules</span>
+            </div>
+            <div class="folder-children" style="display:none">
+              <div class="tree-file" data-file="data_validation">
+                <span class="file-icon">📄</span>
+                <span class="file-name">z_fm_data_validation.abap</span>
+                <span class="file-badge wip">WIP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tree-folder" data-folder="classes">
+            <div class="folder-row">
+              <span class="folder-arrow">▸</span>
+              <span class="folder-icon">📁</span>
+              <span class="folder-name">classes</span>
+            </div>
+            <div class="folder-children" style="display:none">
+              <div class="tree-file" data-file="lcl_developer">
+                <span class="file-icon">📄</span>
+                <span class="file-name">lcl_developer.abap</span>
+                <span class="file-badge done">Done</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tree-folder" data-folder="studies">
+            <div class="folder-row">
+              <span class="folder-arrow">▸</span>
+              <span class="folder-icon">📁</span>
+              <span class="folder-name">studies</span>
+            </div>
+            <div class="folder-children" style="display:none">
+              <div class="tree-file" data-file="internal_tables">
+                <span class="file-icon">📄</span>
+                <span class="file-name">z_study_internal_tables.abap</span>
+                <span class="file-badge study">Study</span>
+              </div>
+              <div class="tree-file" data-file="select_statements">
+                <span class="file-icon">📄</span>
+                <span class="file-name">z_study_select_open_sql.abap</span>
+                <span class="file-badge study">Study</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Code Preview Panel -->
+        <div class="code-preview-panel" id="codePreviewPanel">
+          <div class="preview-empty" id="previewEmpty">
+            <div class="empty-icon">📂</div>
+            <p class="mono">Select a file to preview</p>
+          </div>
+          <div class="preview-content" id="previewContent" style="display:none">
+            <div class="preview-header">
+              <div class="preview-dots">
+                <span class="code-dot red"></span>
+                <span class="code-dot yellow"></span>
+                <span class="code-dot green"></span>
+              </div>
+              <span class="preview-filename mono" id="previewFilename">—</span>
+              <button class="download-btn" id="downloadBtn">
+                ↓ Download
+              </button>
+            </div>
+            <div class="preview-body">
+              <pre class="preview-code" id="previewCode"></pre>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills-section">
+    <div class="container">
+      <div class="section-label">// Skills &amp; Knowledge</div>
+      <h2 class="section-title">Where I <em>Stand</em> Today</h2>
+      <p class="section-sub">Honest snapshot of my current skill levels — always growing, always learning.</p>
+      <div class="skills-grid">
+        <div class="skill-row reveal-skill"><div class="skill-info"><span class="skill-name">ABAP Programming</span><span class="skill-pct">65%</span></div><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div></div>
+        <div class="skill-row reveal-skill"><div class="skill-info"><span class="skill-name">OOP ABAP</span><span class="skill-pct">50%</span></div><div class="skill-bar"><div class="skill-fill" data-width="50"></div></div></div>
+        <div class="skill-row reveal-skill"><div class="skill-info"><span class="skill-name">SAP ERP — Business Modules</span><span class="skill-pct">55%</span></div><div class="skill-bar"><div class="skill-fill" data-width="55"></div></div></div>
+        <div class="skill-row reveal-skill"><div class="skill-info"><span class="skill-name">Business Analysis</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+        <div class="skill-row reveal-skill"><div class="skill-info"><span class="skill-name">ALV Reports</span><span class="skill-pct">45%</span></div><div class="skill-bar"><div class="skill-fill" data-width="45"></div></div></div>
+        <div class="skill-row reveal-skill"><div class="skill-info"><span class="skill-name">Function Modules &amp; BADIs</span><span class="skill-pct">35%</span></div><div class="skill-bar"><div class="skill-fill" data-width="35"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="timeline-section">
+    <div class="container">
+      <div class="section-label">// Learning Journey</div>
+      <h2 class="section-title">My <em>Path</em> So Far</h2>
+      <div class="timeline">
+        <div class="tl-item reveal-tl">
+          <div class="tl-dot"></div>
+          <div class="tl-date mono">2024</div>
+          <div class="tl-content"><h4 class="tl-title">Joined as Business Partner Trainee</h4><p class="tl-text">Started my journey in the corporate SAP environment, learning business processes, stakeholder communication and the role of technology in enterprise operations.</p></div>
+        </div>
+        <div class="tl-item reveal-tl">
+          <div class="tl-dot"></div>
+          <div class="tl-date mono">Early 2025</div>
+          <div class="tl-content"><h4 class="tl-title">First Contact with ABAP</h4><p class="tl-text">Discovered ABAP development and started studying the language fundamentals — syntax, data types, internal tables and basic WRITE/SELECT statements.</p></div>
+        </div>
+        <div class="tl-item reveal-tl">
+          <div class="tl-dot"></div>
+          <div class="tl-date mono">Mid 2025</div>
+          <div class="tl-content"><h4 class="tl-title">OOP ABAP &amp; ALV Reports</h4><p class="tl-text">Moved into Object-Oriented ABAP and started building real ALV Grid reports — combining business knowledge with development skills.</p></div>
+        </div>
+        <div class="tl-item reveal-tl">
+          <div class="tl-dot active"></div>
+          <div class="tl-date mono">2026 →</div>
+          <div class="tl-content"><h4 class="tl-title">Deepening SAP Development</h4><p class="tl-text">Currently exploring Function Modules, BADIs, ABAP Dictionary and SAP module integration — building toward full-stack SAP development capabilities.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Gabriel Damo — Built with purpose.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="projects.js"></script>
+</body>
+</html>
